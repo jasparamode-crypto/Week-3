@@ -67,9 +67,9 @@ footer {
 	width: 100%;
 }
 form {
-	max-width: 600px;
+	width: 600px;
 	/* border: 1px solid red; */
-	width: full;
+	/* width: full; */
 }
 
 .form-group {
